@@ -1,0 +1,6 @@
+# Robots.txt - NS021 Paintball
+
+User-agent: *
+Allow: /
+
+Sitemap: https://markomalinovic.github.io/sitemap.xml
